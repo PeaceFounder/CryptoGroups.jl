@@ -1,5 +1,5 @@
 using .Utils: int2octet!, octet2int, jacobi
-import .Fields: value, modulus, octet, bitlength
+import .Fields: modulus, octet
 using .Curves: ECPoint, gx, gy, field
 using Primes: isprime
 
